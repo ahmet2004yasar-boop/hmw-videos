@@ -23,5 +23,11 @@ Bir mühendislik gerçeğini anlat, sonra aynı mantığı insan hayatına bağl
 3. Dönüş: "And maybe people work the same way."
 4. Kapanış: Düşündüren tek cümle + döngü
 
-## Açık sorular
-Ton, anlatıcı, hesap kimliği ve seri adı kullanıcıyla netleştirilecek.
+## Kararlar (kullanıcı cevapları)
+- Ton: sakin ve düşündürücü
+- Hesap: önce how.machines.work hesabında denenecek
+- Ses: müzik ağırlıklı, az konuşma (yazı ve görsel öne çıkar)
+- İlk konu: ısıl işlem ve ikinci şans (çelik sertleştirilir, sonra menevişlenir)
+
+## Açık
+Seri adı ve videonun ne zaman üretileceği. Kullanıcı onay verene kadar video üretilmeyecek.
